@@ -4,7 +4,7 @@ Building free, interactive AI tools on the web.
 
 <p align="center">
   <a href="https://jobautopsy.work">
-    <img src="./banner.png" alt="Job Autopsy" width="760" />
+    <img src="./banner-v2.png" alt="Job Autopsy" width="760" />
   </a>
 </p>
 
